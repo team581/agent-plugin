@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "team581-toolkit",
+  "description": "Find runs in DogLog Cloud, analyze WPILOG files, test robot code in simulation, and design Team 581 apps.",
+  "version": "1.0.0"
+}

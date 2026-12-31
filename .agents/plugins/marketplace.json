@@ -1,0 +1,17 @@
+{
+  "name": "team581-marketplace",
+  "plugins": [
+    {
+      "name": "team581-toolkit",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

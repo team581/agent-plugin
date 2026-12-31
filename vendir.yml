@@ -1,0 +1,20 @@
+apiVersion: vendir.k14s.io/v1alpha1
+kind: Config
+directories:
+  - path: skills
+    contents:
+      - path: wpilib-simulator
+        git:
+          url: https://github.com/jonahsnider/wpilib-simulator
+          ref: v1.1.0
+        newRootPath: skills/wpilib-simulator
+      - path: analyze-wpilog
+        git:
+          url: https://github.com/jonahsnider/wpilog-parser
+          ref: wpilog-parser-v4.8.0
+        newRootPath: packages/wpilog-parser/skills/analyze-wpilog
+      - path: team581-design
+        git:
+          url: https://github.com/team581/astryx-theme
+          ref: v1.3.0
+        newRootPath: skills/team581-design

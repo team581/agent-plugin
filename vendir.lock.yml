@@ -1,0 +1,23 @@
+apiVersion: vendir.k14s.io/v1alpha1
+directories:
+- contents:
+  - git:
+      commitTitle: 'chore(main): release 1.1.0 (#7)...'
+      sha: 9061bf2abb3e8b1eab6eb2a40fd6fc1c9fc623c8
+      tags:
+      - v1.1.0
+    path: wpilib-simulator
+  - git:
+      commitTitle: 'chore: release main (#140)'
+      sha: bdb41d25fb9ef2e1ad3b46e03a2181bde5b50d82
+      tags:
+      - wpilog-parser-v4.8.0
+    path: analyze-wpilog
+  - git:
+      commitTitle: 'chore(main): release 1.3.0 (#9)...'
+      sha: 82ddebc565977e172174afc46df10ea88da1e6ef
+      tags:
+      - v1.3.0
+    path: team581-design
+  path: skills
+kind: LockConfig

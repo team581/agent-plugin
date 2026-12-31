@@ -1,0 +1,11 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>jonahsnider/renovate-config"],
+  "packageRules": [
+    {
+      "matchManagers": ["vendir"],
+      "matchPackageNames": ["**/wpilog-parser"],
+      "versioning": "regex:^wpilog-parser-v(?<major>\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)$"
+    }
+  ]
+}
